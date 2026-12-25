@@ -5,7 +5,7 @@
 
 I'm a tech founder, maker, and open-source enthusiast exploring how AI agents can interact with the real world.
 
-Currently, I'm the Co-founder & CTO of [Deotaland](https://github.com/Deotaland), where we're building an open Physical Agent platform.
+Currently, I'm the Co-founder & CTO of SUGARAT.
 
 **My belief:** AI agents shouldn't live only on screens. They should be able to see, hear, move, and interact with the physical world.
 
@@ -18,9 +18,6 @@ Currently, I'm the Co-founder & CTO of [Deotaland](https://github.com/Deotaland)
 
 ## 🛠 Featured Projects
 
-### [Deotaland Agent Link](https://github.com/Deotaland/Agent_link)
-An open-source connectivity SDK that brings embedded devices into the world of AI agents.
-
 ### Rorolee — Pocket AI Device
 Exploring portable hardware as an interface between people and AI agents.
 
@@ -31,11 +28,7 @@ Building interactive robots with voice, vision, motion, and physical interaction
 
 I'm interested in collaborating with developers, makers, roboticists, and AI builders worldwide.
 
-**Company:** [Deotaland](https://deotaland.ai)
-
-**Open Source:** [Deotaland GitHub](https://github.com/Deotaland)
-
-**Community:** [Agent Link Discussions](https://github.com/Deotaland/Agent_link/discussions)
+**X:** [@willlingdotcom](https://x.com/willlingdotcom)
 
 ---
 
