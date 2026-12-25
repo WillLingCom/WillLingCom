@@ -18,6 +18,9 @@ Currently, I'm the Co-founder & CTO of SUGARAT.
 
 ## 🛠 Featured Projects
 
+### [SUGARAT](https://sugarat.ai)
+Founded in San Francisco, SUGARAT designs open-source consumer technology, starting with The Button, a wearable screen.
+
 ### Rorolee — Pocket AI Device
 Exploring portable hardware as an interface between people and AI agents.
 
